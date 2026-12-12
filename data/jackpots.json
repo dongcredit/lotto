@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-12T05:28:32Z",
+  "lastUpdated": "2026-12-12T21:48:11Z",
   "powerball": {
     "jackpotMillions": 20,
     "cashMillions": 8.4,
     "nextDraw": "2026-12-12"
   },
   "megaMillions": {
-    "jackpotMillions": 50,
-    "cashMillions": 20.9,
-    "nextDraw": "2026-12-11"
+    "jackpotMillions": 60,
+    "cashMillions": 25.4,
+    "nextDraw": "2026-12-15"
   }
 }
